@@ -1,0 +1,43 @@
+{
+  "name": "inner-monologue-mcp",
+  "version": "1.0.0",
+  "description": "An MCP server implementing a scratchpad for LLM inner monologue",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "inner-monologue-mcp": "dist/index.js"
+  },
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "llm",
+    "claude",
+    "inner-monologue",
+    "tool"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhinav-mangla/inner-monologue-mcp.git"
+  },
+  "author": "abhinav-mangla",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/abhinav-mangla/inner-monologue-mcp/issues"
+  },
+  "homepage": "https://github.com/abhinav-mangla/inner-monologue-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.24"
+  }
+}
