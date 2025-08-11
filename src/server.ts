@@ -1,6 +1,7 @@
 import {McpServer} from "@modelcontextprotocol/sdk/server/mcp.js";
 import {StdioServerTransport} from "@modelcontextprotocol/sdk/server/stdio.js";
 import {z} from "zod";
+import { formatInnerMonologueResponse } from "./format";
 
 export class InnerMonologueServer {
   private mcp: McpServer;
@@ -46,15 +47,7 @@ export class InnerMonologueServer {
         }
       ,
       async ({ thought }) => {
-        // Return a confirmation
-        return {
-          content: [{
-            type: "text",
-            text: thought.length > 50
-              ? `Thought: ${thought.substring(0, 50)}...`
-              : `Thought: ${thought}`
-          }]
-        };
+        return formatInnerMonologueResponse(thought);
       }
     );
   }
