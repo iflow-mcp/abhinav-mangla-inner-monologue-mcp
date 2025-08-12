@@ -1,6 +1,6 @@
 {
   "name": "inner-monologue-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "An MCP server implementing a scratchpad for LLM inner monologue",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -35,7 +35,8 @@
   },
   "homepage": "https://github.com/abhinav-mangla/inner-monologue-mcp#readme",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.17.0"
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
